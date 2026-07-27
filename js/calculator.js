@@ -4,24 +4,165 @@
 // Pricing Database (from WhatsApp chat data)
 const pricingData = {
   routes: {
+
     'panjim': {
       'mopa': { standard: 1400, group: 1300 },
       'dabolim': { standard: 1400, group: 1300 },
       'thivim': { standard: 1200 },
+      'karmali': { standard: 800 },
       'madgao': { standard: 1500 },
       'vasco': { standard: 1500 },
-    },
-    'donapaula': {
-      'dabolim': { standard: 1300 },
-      'mopa': { standard: 1600 },
-      'vasco': { standard: 1300 },
-      'thivim': { standard: 1400 },
-      'madgao': { standard: 1500 },
+      'oldgoa': { standard: 700 },
+      'donapaula': { standard: 700 },
+      'miramar': { standard: 500 },
+      'calangute': { standard: 1100 },
+      'candolim': { standard: 1200 },
       'baga': { standard: 1300 },
-      'calangute': { standard: 1300 },
+      'anjuna': { standard: 1400 },
+      'vagator': { standard: 1500 },
+      'morjim': { standard: 1700 },
+      'arambol': { standard: 2200 },
+      'colva': { standard: 1800 },
+      'palolem': { standard: 3200 }
+    },
+
+    'donapaula': {
+      'panjim': { standard: 700 },
+      'mopa': { standard: 1600 },
+      'dabolim': { standard: 1300 },
+      'thivim': { standard: 1400 },
       'karmali': { standard: 1000 },
       'oldgoa': { standard: 1000 },
+      'vasco': { standard: 1300 },
+      'madgao': { standard: 1500 },
+      'calangute': { standard: 1300 },
+      'candolim': { standard: 1400 },
+      'baga': { standard: 1400 },
+      'anjuna': { standard: 1500 },
+      'vagator': { standard: 1600 },
+      'morjim': { standard: 1800 },
+      'arambol': { standard: 2300 }
     },
+
+    'calangute': {
+      'panjim': { standard: 1100 },
+      'mopa': { standard: 1200 },
+      'dabolim': { standard: 1800 },
+      'thivim': { standard: 900 },
+      'candolim': { standard: 400 },
+      'baga': { standard: 300 },
+      'anjuna': { standard: 700 },
+      'vagator': { standard: 900 },
+      'morjim': { standard: 1200 },
+      'arambol': { standard: 1800 },
+      'madgao': { standard: 2000 }
+    },
+
+    'candolim': {
+      'panjim': { standard: 1200 },
+      'calangute': { standard: 400 },
+      'baga': { standard: 500 },
+      'anjuna': { standard: 800 },
+      'vagator': { standard: 1000 },
+      'mopa': { standard: 1300 },
+      'dabolim': { standard: 1900 },
+      'thivim': { standard: 1000 },
+      'madgao': { standard: 2100 }
+    },
+
+    'baga': {
+      'panjim': { standard: 1300 },
+      'calangute': { standard: 300 },
+      'candolim': { standard: 500 },
+      'anjuna': { standard: 600 },
+      'vagator': { standard: 800 },
+      'morjim': { standard: 1100 },
+      'mopa': { standard: 1300 },
+      'dabolim': { standard: 2000 },
+      'thivim': { standard: 900 }
+    },
+
+    'anjuna': {
+      'panjim': { standard: 1400 },
+      'calangute': { standard: 700 },
+      'baga': { standard: 600 },
+      'vagator': { standard: 300 },
+      'morjim': { standard: 700 },
+      'arambol': { standard: 1400 },
+      'mopa': { standard: 1100 },
+      'dabolim': { standard: 2100 }
+    },
+
+    'vagator': {
+      'panjim': { standard: 1500 },
+      'anjuna': { standard: 300 },
+      'morjim': { standard: 500 },
+      'arambol': { standard: 1200 },
+      'mopa': { standard: 1000 },
+      'dabolim': { standard: 2200 }
+    },
+
+    'morjim': {
+      'panjim': { standard: 1700 },
+      'vagator': { standard: 500 },
+      'arambol': { standard: 800 },
+      'mopa': { standard: 800 },
+      'dabolim': { standard: 2400 }
+    },
+
+    'arambol': {
+      'panjim': { standard: 2200 },
+      'mopa': { standard: 900 },
+      'dabolim': { standard: 2800 },
+      'morjim': { standard: 800 },
+      'vagator': { standard: 1200 }
+    },
+
+    'dabolim': {
+      'panjim': { standard: 1400, group: 1300 },
+      'donapaula': { standard: 1300 },
+      'calangute': { standard: 1800 },
+      'candolim': { standard: 1900 },
+      'baga': { standard: 2000 },
+      'mopa': { standard: 2500 },
+      'madgao': { standard: 900 },
+      'vasco': { standard: 500 },
+      'colva': { standard: 1200 },
+      'palolem': { standard: 2200 }
+    },
+
+    'mopa': {
+      'panjim': { standard: 1400, group: 1300 },
+      'donapaula': { standard: 1600 },
+      'calangute': { standard: 1200 },
+      'candolim': { standard: 1300 },
+      'baga': { standard: 1300 },
+      'vagator': { standard: 1000 },
+      'morjim': { standard: 800 },
+      'arambol': { standard: 900 },
+      'dabolim': { standard: 2500 }
+    },
+
+    'madgao': {
+      'panjim': { standard: 1500 },
+      'dabolim': { standard: 900 },
+      'vasco': { standard: 1000 },
+      'colva': { standard: 700 },
+      'benaulim': { standard: 500 },
+      'varca': { standard: 700 },
+      'cavelossim': { standard: 900 },
+      'palolem': { standard: 1400 }
+    },
+
+    'palolem': {
+      'madgao': { standard: 1400 },
+      'panjim': { standard: 3200 },
+      'dabolim': { standard: 2200 },
+      'mopa': { standard: 4200 },
+      'colva': { standard: 1200 },
+      'cavelossim': { standard: 800 }
+    }
+
   },
 
   nightCharge: 300,
@@ -32,20 +173,35 @@ const pricingData = {
     'donapaula': ['dona paula', 'donapaula', 'dona-paula'],
     'mopa': ['mopa', 'mopa airport'],
     'dabolim': ['dabolim', 'dabolim airport'],
-    'thivim': ['thivim', 'thivim airport'],
+    'thivim': ['thivim'],
     'madgao': ['madgao', 'madgaon'],
     'vasco': ['vasco', 'vasco da gama'],
+    'karmali': ['karmali'],
+    'oldgoa': ['old goa', 'oldgoa'],
+    'miramar': ['miramar'],
+    'calangute': ['calangute', 'calangute beach'],
+    'candolim': ['candolim'],
     'baga': ['baga', 'baga beach'],
-    'calangute': ['calangute', 'kalangut', 'calangute beach'],
-    'karmali': ['karmali', 'karmoali'],
-    'oldgoa': ['old goa', 'oldgoa', 'old goa'],
+    'anjuna': ['anjuna'],
+    'vagator': ['vagator'],
+    'morjim': ['morjim'],
+    'arambol': ['arambol'],
+    'colva': ['colva'],
+    'benaulim': ['benaulim'],
+    'varca': ['varca'],
+    'cavelossim': ['cavelossim'],
+    'palolem': ['palolem']
   },
 };
 
 // Normalize location names
 function normalizeLocation(loc) {
   if (!loc) return null;
-  const normalized = loc.toLowerCase().trim();
+  const normalized = loc
+    .toLowerCase()
+    .replace(/_/g, " ")
+    .replace(/-/g, " ")
+    .trim();
 
   for (const [key, aliases] of Object.entries(pricingData.locationAliases)) {
     if (aliases.includes(normalized)) {
@@ -72,7 +228,9 @@ function getAllLocations() {
   Object.values(pricingData.routes).forEach(destinations => {
     Object.keys(destinations).forEach(key => {
       if (!seen.has(key)) {
-        const displayName = pricingData.locationAliases[key][0];
+        const displayName = pricingData.locationAliases[key]
+          ? pricingData.locationAliases[key][0]
+          : key.replace(/_/g, " ");
         locations[key] = displayName.charAt(0).toUpperCase() + displayName.slice(1);
         seen.add(key);
       }
@@ -109,7 +267,7 @@ function calculateFare(pickup, drop, isNight = false, isGroup = false) {
   const routes = pricingData.routes;
   let baseFare = 0;
 
-  if (routes[pickupNorm] && routes[pickupNorm][dropNorm]) {
+  if (routes[pickupNorm]?.[dropNorm]) {
     const routePricing = routes[pickupNorm][dropNorm];
 
     if (isGroup && routePricing.group) {
@@ -224,4 +382,20 @@ document.addEventListener('DOMContentLoaded', function () {
   if (isNightTime()) {
     nightCheckbox.checked = true;
   }
+});
+
+Object.keys(pricingData.routes).forEach(from => {
+  Object.keys(pricingData.routes[from]).forEach(to => {
+
+    if (!pricingData.routes[to]) {
+      pricingData.routes[to] = {};
+    }
+
+    if (!pricingData.routes[to][from]) {
+      pricingData.routes[to][from] = {
+        ...pricingData.routes[from][to]
+      };
+    }
+
+  });
 });
